@@ -1,6 +1,7 @@
 ### 限流概述：
    * 限制维度：API 路径 + 客户端 IP
    * 利用Lua脚本实现原子化限流
+   * redis配置可添加到 config.go文件中，放在 config目录下
 
 #### 固定窗口(fix_window.go)：
    * 数据结构：string
