@@ -41,7 +41,7 @@ func checkSlidingLimit(key string, window time.Duration, maxCount int64, current
 -- KEYS[1] = 限流 key
 -- ARGV[1] = 窗口大小（秒）
 -- ARGV[2] = 最大请求数
--- ARGV[3] = 当前时间戳（秒）
+-- ARGV[3] = 当前时间戳（毫秒）
 
 local window = tonumber(ARGV[1])
 local limit = tonumber(ARGV[2])
